@@ -1,0 +1,146 @@
+{
+  "school": {
+    "name": "Greenwood Public School",
+    "academic_year": "2025-2026",
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "period_duration_minutes": 45,
+    "breaks": [
+      { "after_period": 2, "name": "Short Break", "duration_minutes": 10 },
+      { "after_period": 4, "name": "Lunch Break", "duration_minutes": 30 },
+      { "after_period": 6, "name": "Short Break", "duration_minutes": 10 }
+    ],
+    "period_timings": [
+      { "period": 1, "start": "08:00", "end": "08:45" },
+      { "period": 2, "start": "08:45", "end": "09:30" },
+      { "break": "Short Break", "start": "09:30", "end": "09:40" },
+      { "period": 3, "start": "09:40", "end": "10:25" },
+      { "period": 4, "start": "10:25", "end": "11:10" },
+      { "break": "Lunch Break", "start": "11:10", "end": "11:40" },
+      { "period": 5, "start": "11:40", "end": "12:25" },
+      { "period": 6, "start": "12:25", "end": "13:10" },
+      { "break": "Short Break", "start": "13:10", "end": "13:20" },
+      { "period": 7, "start": "13:20", "end": "14:05" },
+      { "period": 8, "start": "14:05", "end": "14:50" }
+    ]
+  },
+  "classes": [
+    {
+      "class": "Grade 1",
+      "section": "A",
+      "class_teacher": "Mrs. Sunita Sharma",
+      "total_students": 35,
+      "subjects": ["English", "Hindi", "Mathematics", "EVS", "Art & Craft", "Physical Education", "Music"],
+      "timetable": {
+        "Monday":    ["English", "Mathematics", "Hindi", "EVS", "Art & Craft", "Physical Education", "Music", "English"],
+        "Tuesday":   ["Hindi", "English", "Mathematics", "Art & Craft", "EVS", "Music", "Physical Education", "Hindi"],
+        "Wednesday": ["Mathematics", "Hindi", "English", "Physical Education", "Music", "EVS", "Art & Craft", "Mathematics"],
+        "Thursday":  ["EVS", "Art & Craft", "Hindi", "English", "Mathematics", "Physical Education", "EVS", "Music"],
+        "Friday":    ["Music", "EVS", "Art & Craft", "Mathematics", "English", "Hindi", "Mathematics", "EVS"],
+        "Saturday":  ["Physical Education", "English", "Mathematics", "Hindi", "EVS", "Art & Craft", null, null]
+      }
+    },
+    {
+      "class": "Grade 5",
+      "section": "B",
+      "class_teacher": "Mr. Rakesh Verma",
+      "total_students": 40,
+      "subjects": ["English", "Hindi", "Mathematics", "Science", "Social Studies", "Computer", "Art & Craft", "Physical Education", "Moral Science"],
+      "timetable": {
+        "Monday":    ["Mathematics", "English", "Hindi", "Science", "Social Studies", "Computer", "Art & Craft", "Physical Education"],
+        "Tuesday":   ["English", "Mathematics", "Science", "Hindi", "Computer", "Social Studies", "Moral Science", "Mathematics"],
+        "Wednesday": ["Hindi", "Science", "Mathematics", "English", "Art & Craft", "Physical Education", "Social Studies", "Computer"],
+        "Thursday":  ["Science", "Social Studies", "English", "Mathematics", "Hindi", "Moral Science", "Computer", "Art & Craft"],
+        "Friday":    ["Social Studies", "Hindi", "Computer", "Science", "Mathematics", "English", "Physical Education", "Moral Science"],
+        "Saturday":  ["Computer", "Art & Craft", "Hindi", "English", "Mathematics", "Science", null, null]
+      }
+    },
+    {
+      "class": "Grade 8",
+      "section": "A",
+      "class_teacher": "Mrs. Priya Nair",
+      "total_students": 42,
+      "subjects": ["English", "Hindi", "Mathematics", "Physics", "Chemistry", "Biology", "History", "Geography", "Computer Science", "Physical Education"],
+      "timetable": {
+        "Monday":    ["Mathematics", "Physics", "English", "Chemistry", "Hindi", "Biology", "History", "Physical Education"],
+        "Tuesday":   ["Physics", "Mathematics", "Chemistry", "English", "Biology", "Geography", "Computer Science", "Hindi"],
+        "Wednesday": ["English", "Chemistry", "Mathematics", "Physics", "Geography", "History", "Hindi", "Biology"],
+        "Thursday":  ["Chemistry", "English", "Biology", "Mathematics", "Computer Science", "Physics", "Geography", "History"],
+        "Friday":    ["Biology", "History", "Physics", "Geography", "Mathematics", "English", "Chemistry", "Computer Science"],
+        "Saturday":  ["Geography", "Computer Science", "English", "Hindi", "Mathematics", "Physical Education", null, null]
+      }
+    },
+    {
+      "class": "Grade 10",
+      "section": "A",
+      "class_teacher": "Mr. Anil Gupta",
+      "total_students": 38,
+      "subjects": ["English", "Hindi", "Mathematics", "Physics", "Chemistry", "Biology", "Social Science", "Computer Applications", "Physical Education"],
+      "timetable": {
+        "Monday":    ["Physics", "Mathematics", "English", "Chemistry", "Hindi", "Social Science", "Biology", "Computer Applications"],
+        "Tuesday":   ["Mathematics", "Physics", "Chemistry", "English", "Biology", "Hindi", "Social Science", "Mathematics"],
+        "Wednesday": ["English", "Chemistry", "Physics", "Mathematics", "Social Science", "Biology", "Hindi", "Physical Education"],
+        "Thursday":  ["Chemistry", "English", "Mathematics", "Biology", "Physics", "Computer Applications", "Social Science", "Hindi"],
+        "Friday":    ["Biology", "Social Science", "English", "Physics", "Mathematics", "Chemistry", "Computer Applications", "Biology"],
+        "Saturday":  ["Computer Applications", "Hindi", "Mathematics", "English", "Physics", "Social Science", null, null]
+      }
+    },
+    {
+      "class": "Grade 12",
+      "section": "Science",
+      "class_teacher": "Dr. Meena Kapoor",
+      "total_students": 30,
+      "subjects": ["English", "Physics", "Chemistry", "Mathematics", "Biology", "Computer Science", "Physical Education"],
+      "timetable": {
+        "Monday":    ["Physics", "Chemistry", "English", "Mathematics", "Biology", "Computer Science", "Physics", "Physical Education"],
+        "Tuesday":   ["Mathematics", "Physics", "Chemistry", "English", "Computer Science", "Biology", "Mathematics", "Chemistry"],
+        "Wednesday": ["Chemistry", "Mathematics", "Physics", "Biology", "English", "Physics", "Computer Science", "Mathematics"],
+        "Thursday":  ["English", "Biology", "Mathematics", "Physics", "Chemistry", "Mathematics", "Biology", "Computer Science"],
+        "Friday":    ["Biology", "English", "Computer Science", "Chemistry", "Mathematics", "Physics", "English", "Biology"],
+        "Saturday":  ["Computer Science", "Physics", "Mathematics", "Chemistry", "English", "Physical Education", null, null]
+      }
+    }
+  ],
+  "teachers": [
+    { "id": "T001", "name": "Mrs. Sunita Sharma", "subjects": ["English", "Hindi"], "classes_assigned": ["Grade 1-A", "Grade 2-A"] },
+    { "id": "T002", "name": "Mr. Rakesh Verma",  "subjects": ["Mathematics", "Science"], "classes_assigned": ["Grade 5-B", "Grade 6-A"] },
+    { "id": "T003", "name": "Mrs. Priya Nair",   "subjects": ["Biology", "Chemistry"], "classes_assigned": ["Grade 8-A", "Grade 9-A"] },
+    { "id": "T004", "name": "Mr. Anil Gupta",    "subjects": ["Physics", "Mathematics"], "classes_assigned": ["Grade 10-A", "Grade 11-A"] },
+    { "id": "T005", "name": "Dr. Meena Kapoor",  "subjects": ["Chemistry", "Biology"], "classes_assigned": ["Grade 12-Science"] },
+    { "id": "T006", "name": "Mr. Suresh Yadav",  "subjects": ["Physical Education"], "classes_assigned": ["All Grades"] },
+    { "id": "T007", "name": "Ms. Anjali Singh",  "subjects": ["Computer Science", "Computer Applications"], "classes_assigned": ["Grade 8-A", "Grade 10-A", "Grade 12-Science"] },
+    { "id": "T008", "name": "Mrs. Kavita Joshi", "subjects": ["Art & Craft", "Music"], "classes_assigned": ["Grade 1-A", "Grade 5-B"] },
+    { "id": "T009", "name": "Mr. Deepak Mishra", "subjects": ["History", "Geography", "Social Studies", "Social Science"], "classes_assigned": ["Grade 8-A", "Grade 10-A"] },
+    { "id": "T010", "name": "Ms. Ritu Agarwal",  "subjects": ["English"], "classes_assigned": ["Grade 8-A", "Grade 10-A", "Grade 12-Science"] }
+  ],
+  "holidays": [
+    { "date": "2025-08-15", "name": "Independence Day" },
+    { "date": "2025-10-02", "name": "Gandhi Jayanti" },
+    { "date": "2025-10-20", "name": "Dussehra" },
+    { "date": "2025-11-01", "name": "Diwali (Start)", "duration_days": 3 },
+    { "date": "2025-12-25", "name": "Christmas" },
+    { "date": "2026-01-26", "name": "Republic Day" },
+    { "date": "2026-03-10", "name": "Holi" }
+  ],
+  "exam_schedule": [
+    {
+      "exam": "Unit Test 1",
+      "start_date": "2025-09-01",
+      "end_date": "2025-09-07"
+    },
+    {
+      "exam": "Mid-Term Examination",
+      "start_date": "2025-11-10",
+      "end_date": "2025-11-20"
+    },
+    {
+      "exam": "Unit Test 2",
+      "start_date": "2026-01-12",
+      "end_date": "2026-01-18"
+    },
+    {
+      "exam": "Annual Examination",
+      "start_date": "2026-03-02",
+      "end_date": "2026-03-20"
+    }
+  ]
+}

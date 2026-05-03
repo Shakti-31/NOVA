@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "dataset_type": "school_timetable_qa",
+    "version": "2.0",
+    "description": "Comprehensive school timetable with Q&A format for RAG applications",
+    "school_name": "Greenwood Public School",
+    "academic_year": "2025-2026",
+    "total_classes": 5,
+    "total_teachers": 10,
+    "total_subjects": 15
+  },
+  "qa_pairs": [
+    {
+      "question": "What is Greenwood Public School?",
+      "answer": "Greenwood Public School is a comprehensive educational institution offering classes from Grade 1 to Grade 12 with a focus on academic excellence and holistic development.",
+      "category": "General Information",
+      "source": "school_info"
+    },
+    {
+      "question": "What are the school working days?",
+      "answer": "Greenwood Public School operates from Monday to Saturday, with Sunday being the weekly holiday.",
+      "category": "School Schedule",
+      "source": "school_info"
+    },
+    {
+      "question": "What is the duration of each period?",
+      "answer": "Each period at Greenwood Public School is 45 minutes long, providing adequate time for in-depth learning and interaction.",
+      "category": "School Schedule",
+      "source": "school_info"
+    },
+    {
+      "question": "What are the break timings at Greenwood Public School?",
+      "answer": "The school has three breaks: Short Break (10 minutes) after period 2, Lunch Break (30 minutes) after period 4, and another Short Break (10 minutes) after period 6.",
+      "category": "School Schedule",
+      "source": "school_info"
+    },
+    {
+      "question": "When does the school day start and end?",
+      "answer": "The school day starts at 08:00 AM with the first period and ends at 02:50 PM after the eighth period.",
+      "category": "School Schedule",
+      "source": "school_info"
+    },
+    {
+      "question": "What subjects are taught in Grade 1?",
+      "answer": "Grade 1 students learn English, Hindi, Mathematics, Environmental Studies (EVS), Art & Craft, Physical Education, and Music.",
+      "category": "Curriculum",
+      "source": "grade_1"
+    },
+    {
+      "question": "Who is the class teacher for Grade 1-A?",
+      "answer": "Mrs. Sunita Sharma is the class teacher for Grade 1-A, and she also teaches English and Hindi.",
+      "category": "Teachers",
+      "source": "teachers"
+    },
+    {
+      "question": "How many students are there in Grade 1-A?",
+      "answer": "Grade 1-A has 35 students, providing an optimal teacher-to-student ratio for personalized attention.",
+      "category": "Classes",
+      "source": "grade_1"
+    },
+    {
+      "question": "What is the timetable for Grade 1 on Monday?",
+      "answer": "On Monday, Grade 1-A has: Period 1-English, Period 2-Mathematics, Period 3-Hindi, Period 4-EVS, Period 5-Art & Craft, Period 6-Physical Education, Period 7-Music, and Period 8-English.",
+      "category": "Timetable",
+      "source": "grade_1"
+    },
+    {
+      "question": "What subjects are taught in Grade 5?",
+      "answer": "Grade 5 curriculum includes English, Hindi, Mathematics, Science, Social Studies, Computer, Art & Craft, Physical Education, and Moral Science.",
+      "category": "Curriculum",
+      "source": "grade_5"
+    },
+    {
+      "question": "Who teaches Grade 5-B?",
+      "answer": "Mr. Rakesh Verma is the class teacher for Grade 5-B and teaches Mathematics and Science.",
+      "category": "Teachers",
+      "source": "teachers"
+    },
+    {
+      "question": "How many students are there in Grade 5-B?",
+      "answer": "Grade 5-B has 40 students enrolled for the academic year 2025-2026.",
+      "category": "Classes",
+      "source": "grade_5"
+    },
+    {
+      "question": "What science subjects are taught in Grade 8?",
+      "answer": "Grade 8 students study Physics, Chemistry, and Biology as separate science subjects, along with Mathematics, English, Hindi, History, Geography, Computer Science, and Physical Education.",
+      "category": "Curriculum",
+      "source": "grade_8"
+    },
+    {
+      "question": "Who is the class teacher for Grade 8-A?",
+      "answer": "Mrs. Priya Nair is the class teacher for Grade 8-A and specializes in teaching Biology and Chemistry.",
+      "category": "Teachers",
+      "source": "teachers"
+    },
+    {
+      "question": "What is the Grade 8 timetable for Wednesday?",
+      "answer": "Wednesday timetable for Grade 8-A: Period 1-English, Period 2-Chemistry, Period 3-Mathematics, Period 4-Physics, Period 5-Geography, Period 6-History, Period 7-Hindi, and Period 8-Biology.",
+      "category": "Timetable",
+      "source": "grade_8"
+    },
+    {
+      "question": "What subjects are offered in Grade 10?",
+      "answer": "Grade 10 students study English, Hindi, Mathematics, Physics, Chemistry, Biology, Social Science, Computer Applications, and Physical Education.",
+      "category": "Curriculum",
+      "source": "grade_10"
+    },
+    {
+      "question": "Who teaches Grade 10-A?",
+      "answer": "Mr. Anil Gupta is the class teacher for Grade 10-A and teaches Physics and Mathematics.",
+      "category": "Teachers",
+      "source": "teachers"
+    },
+    {
+      "question": "What is the science stream curriculum in Grade 12?",
+      "answer": "Grade 12 Science stream includes English, Physics, Chemistry, Mathematics, Biology, Computer Science, and Physical Education.",
+      "category": "Curriculum",
+      "source": "grade_12"
+    },
+    {
+      "question": "Who is the class teacher for Grade 12 Science?",
+      "answer": "Dr. Meena Kapoor is the class teacher for Grade 12 Science section and teaches Chemistry and Biology.",
+      "category": "Teachers",
+      "source": "teachers"
+    },
+    {
+      "question": "How many students are in Grade 12 Science?",
+      "answer": "Grade 12 Science section has 30 students preparing for their board examinations and higher education.",
+      "category": "Classes",
+      "source": "grade_12"
+    },
+    {
+      "question": "Who teaches Computer Science at Greenwood Public School?",
+      "answer": "Ms. Anjali Singh teaches Computer Science and Computer Applications to Grade 8-A, Grade 10-A, and Grade 12 Science students.",
+      "category": "Teachers",
+      "source": "teachers"
+    },
+    {
+      "question": "Who teaches Physical Education?",
+      "answer": "Mr. Suresh Yadav is the Physical Education teacher and conducts classes for all grades from Grade 1 to Grade 12.",
+      "category": "Teachers",
+      "source": "teachers"
+    },
+    {
+      "question": "What subjects does Mrs. Kavita Joshi teach?",
+      "answer": "Mrs. Kavita Joshi teaches Art & Craft and Music to Grade 1-A and Grade 5-B students.",
+      "category": "Teachers",
+      "source": "teachers"
+    },
+    {
+      "question": "Who teaches Social Studies and Social Science?",
+      "answer": "Mr. Deepak Mishra teaches History, Geography, Social Studies, and Social Science to Grade 8-A and Grade 10-A students.",
+      "category": "Teachers",
+      "source": "teachers"
+    },
+    {
+      "question": "What are the major holidays in the academic year 2025-2026?",
+      "answer": "Major holidays include Independence Day (August 15), Gandhi Jayanti (October 2), Dussehra (October 20), Diwali (November 1-3), Christmas (December 25), Republic Day (January 26), and Holi (March 10).",
+      "category": "Holidays",
+      "source": "holidays"
+    },
+    {
+      "question": "When is the Diwali vacation?",
+      "answer": "Diwali vacation starts on November 1, 2025, and lasts for 3 days, from November 1 to November 3, 2025.",
+      "category": "Holidays",
+      "source": "holidays"
+    },
+    {
+      "question": "What is the examination schedule for the academic year?",
+      "answer": "The examination schedule includes: Unit Test 1 (September 1-7, 2025), Mid-Term Examination (November 10-20, 2025), Unit Test 2 (January 12-18, 2026), and Annual Examination (March 2-20, 2026).",
+      "category": "Examinations",
+      "source": "exams"
+    },
+    {
+      "question": "When are the annual examinations conducted?",
+      "answer": "The Annual Examinations for the academic year 2025-2026 are scheduled from March 2 to March 20, 2026.",
+      "category": "Examinations",
+      "source": "exams"
+    },
+    {
+      "question": "What facilities are available at Greenwood Public School?",
+      "answer": "Greenwood Public School offers well-equipped science laboratories, computer labs, art and craft rooms, music rooms, sports facilities, and a library to support comprehensive education.",
+      "category": "Facilities",
+      "source": "school_info"
+    },
+    {
+      "question": "What is the school's approach to education?",
+      "answer": "Greenwood Public School follows a holistic approach to education, focusing on academic excellence, character development, physical fitness, and creative expression through a balanced curriculum.",
+      "category": "Philosophy",
+      "source": "school_info"
+    },
+    {
+      "question": "How can parents contact the school?",
+      "answer": "Parents can contact Greenwood Public School during school hours (8:00 AM to 3:00 PM) through the school office, via email at info@greenwoodschool.edu, or by calling the main reception number.",
+      "category": "Contact",
+      "source": "school_info"
+    },
+    {
+      "question": "What extracurricular activities are offered?",
+      "answer": "Greenwood Public School offers various extracurricular activities including sports, music, art, computer clubs, science exhibitions, and cultural events to promote overall development.",
+      "category": "Activities",
+      "source": "school_info"
+    },
+    {
+      "question": "What is the student strength across all grades?",
+      "answer": "The total student strength across all grades at Greenwood Public School is approximately 185 students, with class sizes ranging from 30 to 42 students per section.",
+      "category": "Statistics",
+      "source": "school_info"
+    }
+  ],
+  "detailed_timetable": {
+    "period_schedule": [
+      {"period": 1, "time": "08:00-08:45", "subject": "Various"},
+      {"period": 2, "time": "08:45-09:30", "subject": "Various"},
+      {"break": "Short Break", "time": "09:30-09:40"},
+      {"period": 3, "time": "09:40-10:25", "subject": "Various"},
+      {"period": 4, "time": "10:25-11:10", "subject": "Various"},
+      {"break": "Lunch Break", "time": "11:10-11:40"},
+      {"period": 5, "time": "11:40-12:25", "subject": "Various"},
+      {"period": 6, "time": "12:25-13:10", "subject": "Various"},
+      {"break": "Short Break", "time": "13:10-13:20"},
+      {"period": 7, "time": "13:20-14:05", "subject": "Various"},
+      {"period": 8, "time": "14:05-14:50", "subject": "Various"}
+    ]
+  },
+  "teacher_workload": {
+    "Mrs. Sunita Sharma": {"subjects": ["English", "Hindi"], "classes": ["Grade 1-A"], "periods_per_week": 35},
+    "Mr. Rakesh Verma": {"subjects": ["Mathematics", "Science"], "classes": ["Grade 5-B"], "periods_per_week": 40},
+    "Mrs. Priya Nair": {"subjects": ["Biology", "Chemistry"], "classes": ["Grade 8-A"], "periods_per_week": 42},
+    "Mr. Anil Gupta": {"subjects": ["Physics", "Mathematics"], "classes": ["Grade 10-A"], "periods_per_week": 38},
+    "Dr. Meena Kapoor": {"subjects": ["Chemistry", "Biology"], "classes": ["Grade 12-Science"], "periods_per_week": 30},
+    "Mr. Suresh Yadav": {"subjects": ["Physical Education"], "classes": ["All Grades"], "periods_per_week": 25},
+    "Ms. Anjali Singh": {"subjects": ["Computer Science", "Computer Applications"], "classes": ["Grade 8-A", "Grade 10-A", "Grade 12-Science"], "periods_per_week": 45},
+    "Mrs. Kavita Joshi": {"subjects": ["Art & Craft", "Music"], "classes": ["Grade 1-A", "Grade 5-B"], "periods_per_week": 30},
+    "Mr. Deepak Mishra": {"subjects": ["History", "Geography", "Social Studies", "Social Science"], "classes": ["Grade 8-A", "Grade 10-A"], "periods_per_week": 40},
+    "Ms. Ritu Agarwal": {"subjects": ["English"], "classes": ["Grade 8-A", "Grade 10-A", "Grade 12-Science"], "periods_per_week": 35}
+  }
+}

@@ -1,0 +1,107 @@
+[
+    {
+        "id": "nova_001",
+        "question": "What is NovaSpark AI?",
+        "answer": "NovaSpark AI is a technology startup founded in 2021 and headquartered in Bangalore, India, with a satellite office in San Francisco, USA. The company builds AI-powered SaaS tools that help small and medium businesses automate customer support, lead generation, and internal workflows. NovaSpark AI serves over 3,000 businesses across 28 countries as of 2026.",
+        "category": "company",
+        "keywords": ["novaspark ai", "company", "startup", "bangalore", "san francisco"]
+    },
+    {
+        "id": "nova_002",
+        "question": "Who founded NovaSpark AI?",
+        "answer": "NovaSpark AI was founded in October 2021 by Aryan Mehta (CEO) and Priya Nair (CTO). Aryan was formerly an engineer at Google, and Priya was an engineer at Flipkart. The idea originated from Aryan's frustration with the cost and complexity of enterprise automation tools while consulting for small retailers.",
+        "category": "company",
+        "keywords": ["founders", "aryan mehta", "priya nair", "google", "flipkart"]
+    },
+    {
+        "id": "nova_003",
+        "question": "What is NovaSpark AI's mission?",
+        "answer": "NovaSpark AI's mission is to make intelligent automation accessible to every business, regardless of size or technical expertise. The company envisions a world where repetitive work is fully delegated to AI, freeing humans to focus on creativity, strategy, and relationships.",
+        "category": "company",
+        "keywords": ["mission", "vision", "automation", "accessibility"]
+    },
+    {
+        "id": "nova_004",
+        "question": "What products does NovaSpark AI offer?",
+        "answer": "NovaSpark AI offers three main products: SupportBot Pro (AI-powered customer support automation), LeadSpark (AI-driven lead generation and nurturing), and FlowDesk (no-code internal workflow automation). These tools help businesses automate customer support, sales processes, and internal workflows.",
+        "category": "products",
+        "keywords": ["products", "supportbot pro", "leadspark", "flowdesk", "automation"]
+    },
+    {
+        "id": "nova_005",
+        "question": "What is SupportBot Pro?",
+        "answer": "SupportBot Pro is NovaSpark AI's flagship customer support automation platform. It uses large language models fine-tuned on business-specific data to handle customer queries via chat, email, and WhatsApp. Key features include multi-channel inbox, automatic ticket classification, human handoff, sentiment analysis, and multilingual support in 22 languages. Pricing starts at $49/month.",
+        "category": "products",
+        "keywords": ["supportbot pro", "customer support", "automation", "chat", "email", "whatsapp"]
+    },
+    {
+        "id": "nova_006",
+        "question": "What is LeadSpark?",
+        "answer": "LeadSpark is an AI-driven lead generation and nurturing tool. It integrates with CRM platforms like HubSpot, Salesforce, and Zoho to score leads in real time, personalize outreach, and automate follow-up sequences. LeadSpark has helped customers increase qualified lead conversion rates by an average of 34%. Pricing is $79/month per seat.",
+        "category": "products",
+        "keywords": ["leadspark", "lead generation", "crm", "hubspot", "salesforce", "zoho"]
+    },
+    {
+        "id": "nova_007",
+        "question": "What is FlowDesk?",
+        "answer": "FlowDesk is a no-code internal workflow automation builder. Teams can create automated approval chains, data sync pipelines, and scheduled reports without writing code. FlowDesk connects to 150+ third-party apps via native integrations and Zapier. It was launched in February 2026 and has already onboarded 420 businesses in its first quarter.",
+        "category": "products",
+        "keywords": ["flowdesk", "workflow automation", "no-code", "integrations", "zapier"]
+    },
+    {
+        "id": "nova_008",
+        "question": "How much do NovaSpark AI products cost?",
+        "answer": "NovaSpark AI offers three pricing tiers: Starter (up to 3 users, limited integrations, $49/month), Growth (up to 20 users, all integrations, priority support, $149/month), and Enterprise (unlimited users, custom SLA, dedicated account manager, custom pricing). Annual billing offers a 20% discount. A 14-day free trial is available for all plans.",
+        "category": "pricing",
+        "keywords": ["pricing", "cost", "starter", "growth", "enterprise", "free trial"]
+    },
+    {
+        "id": "nova_009",
+        "question": "Is NovaSpark AI secure and compliant?",
+        "answer": "Yes, NovaSpark AI is SOC 2 Type II certified and GDPR compliant. All data is encrypted at rest (AES-256) and in transit (TLS 1.3). The platform supports SSO via SAML 2.0 and OAuth 2.0, role-based access control, and provides data residency options in India, EU, and the US.",
+        "category": "security",
+        "keywords": ["security", "compliance", "soc 2", "gdpr", "encryption", "sso"]
+    },
+    {
+        "id": "nova_010",
+        "question": "What integrations does NovaSpark AI support?",
+        "answer": "NovaSpark AI products support integrations with 150+ tools including Salesforce, HubSpot, Zoho CRM, Freshdesk, Intercom, Shopify, WooCommerce, Slack, Microsoft Teams, Google Workspace, WhatsApp Business API, and Razorpay. Custom integrations can be built using the REST API.",
+        "category": "integrations",
+        "keywords": ["integrations", "salesforce", "hubspot", "slack", "teams", "api"]
+    },
+    {
+        "id": "nova_011",
+        "question": "How many customers does NovaSpark AI have?",
+        "answer": "As of May 2026, NovaSpark AI serves over 3,000 businesses across 28 countries. SupportBot Pro alone surpassed 3,000 active business customers in April 2026, up from 1,800 a year earlier. The platform processes over 4 million customer interactions per month.",
+        "category": "customers",
+        "keywords": ["customers", "businesses", "countries", "growth", "metrics"]
+    },
+    {
+        "id": "nova_012",
+        "question": "How many employees work at NovaSpark AI?",
+        "answer": "As of May 2026, NovaSpark AI employs 142 full-time staff and 35 contractors. The company has a hybrid-first work culture with two anchor days per week in office. The leadership team includes Aryan Mehta (CEO), Priya Nair (CTO), Rohan Desai (VP Sales), Meera Krishnan (Head Marketing), and Samuel Adeyemi (VP Engineering).",
+        "category": "company",
+        "keywords": ["employees", "team", "leadership", "hybrid work", "culture"]
+    },
+    {
+        "id": "nova_013",
+        "question": "How much funding has NovaSpark AI raised?",
+        "answer": "NovaSpark AI has raised a total of $18.5 million in funding across three rounds: $1.2M seed round in March 2022 led by Blume Ventures, $7M Series A in November 2023 led by Accel India, and $10.3M Series B in January 2026 led by Tiger Global. The latest round is earmarked for US expansion and R&D.",
+        "category": "funding",
+        "keywords": ["funding", "investment", "seed", "series a", "series b", "tiger global"]
+    },
+    {
+        "id": "nova_014",
+        "question": "Does NovaSpark AI offer a free trial?",
+        "answer": "Yes, NovaSpark AI offers a 14-day free trial for all plans - Starter, Growth, and Enterprise. No credit card is required to start the trial. You get access to all features of your selected plan during the trial period. After 14 days, you can choose to subscribe or your account will be paused.",
+        "category": "pricing",
+        "keywords": ["free trial", "14 days", "no credit card", "trial period"]
+    },
+    {
+        "id": "nova_015",
+        "question": "What languages does SupportBot Pro support?",
+        "answer": "SupportBot Pro supports 22 languages including English, Hindi, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Gujarati, Punjabi, Spanish, French, German, Portuguese, Arabic, Bahasa Indonesia, Thai, Vietnamese, Japanese, Korean, Simplified Chinese, and Traditional Chinese. Auto-language detection is enabled by default.",
+        "category": "products",
+        "keywords": ["languages", "multilingual", "supportbot pro", "translation", "auto-detection"]
+    }
+]
